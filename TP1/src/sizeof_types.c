@@ -1,3 +1,26 @@
+/*
+Écrivez un programme nommé sizeof_types.c dans la fonction main() qui affiche 
+la taille en octets des différents types de base. Assurez-vous d'inclure à la 
+fois les versions signées (signed) et non-signées (unsigned) lorsque cela est pertinent.
+
+Les types à afficher sont les suivants :
+i. char
+ii. short
+iii. int
+iv. long int
+v. long long int
+vi. float
+vii. double
+viii. long double
+
+Compilez et exécutez le programme pour obtenir les tailles de ces types de données en octets. 
+Assurez-vous que toutes les instructions sont incluses dans la fonction main().
+
+Attention : il n'existe pas de versions unsigned ou signed pour les types de données suivants :
+    float
+    double
+    long double */
+    
 #include <stdio.h>
 #include <string.h>
 
