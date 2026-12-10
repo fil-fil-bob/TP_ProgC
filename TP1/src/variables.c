@@ -1,4 +1,8 @@
 /*
+*************************************************************
+1.4 - Affectation et affichage des variables de types de base
+*************************************************************
+
 Écrivez un programme nommé variables.c dans la fonction main() qui affecte et affiche 
 les valeurs des variables de différents types de base. Assurez-vous d'utiliser à la fois 
 les versions signées (signed) et non-signées (unsigned) lorsque cela est pertinent.

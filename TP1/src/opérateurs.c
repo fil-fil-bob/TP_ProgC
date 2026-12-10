@@ -1,7 +1,7 @@
 /*
-****************************************************
-Utilisation des opérateurs arithmétiques et logiques
-****************************************************
+**********************************************************
+1.5 - Utilisation des opérateurs arithmétiques et logiques
+**********************************************************
 Écrivez un programme nommé opérateurs.c dans la fonction main() qui utilise deux variables a et b avec les valeurs suivantes :
 i. a = 16
 ii. b = 3

@@ -1,5 +1,7 @@
 /*
-Calcul de l'aire et du périmètre d'un cercle en C
+*******************************************************
+1.2 - Calcul de l'aire et du périmètre d'un cercle en C
+*******************************************************
 
 À l'intérieur du fichier cercle.c, écrivez un programme en C qui calcule à la fois l'aire et le périmètre d'un cercle. Utilisez une variable rayon de type float ou double pour stocker le rayon du cercle.
 
